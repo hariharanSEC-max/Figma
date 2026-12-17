@@ -43,15 +43,14 @@ Select the specific frame while generating code using Anima plugin.
   <title>CELZANA Cultural Registration</title>
   <style>
     :root {
-      --teal: #1ba39c;
-      --pink: #ff6b8a;
-      --purple: #9b75d1;
-      --blue: #4c84c4;
-      --cyan: #5ab7b2;
-      --ink: #f8f4e8;
-      --gold: #eacb83;
-      --surface: #171c2c;
-      --field: #252c41;
+      --teal: #735b47;
+      --pink: #9a6647;
+      --purple: #7a5a46;
+      --blue: #6f7d76;
+      --cyan: #8a7159;
+      --ink: #3f352d;
+      --surface: #fffaf2;
+      --field: #eee4d7;
     }
 
     * { box-sizing: border-box; }
@@ -60,10 +59,7 @@ Select the specific frame while generating code using Anima plugin.
       margin: 0;
       min-height: 100vh;
       padding: 30px;
-      background:
-        radial-gradient(circle at 15% 10%, rgb(155 117 209 / 18%), transparent 28rem),
-        radial-gradient(circle at 85% 85%, rgb(27 163 156 / 14%), transparent 26rem),
-        #0d1120;
+      background: #e9dfd2;
       color: var(--ink);
       font-family: Arial, Helvetica, sans-serif;
     }
@@ -83,9 +79,9 @@ Select the specific frame while generating code using Anima plugin.
       flex-direction: column;
       align-items: center;
       background: var(--surface);
-      box-shadow: 0 18px 45px rgb(0 0 0 / 38%);
-      border: 1px solid rgb(234 203 131 / 18%);
-      border-radius: 18px;
+      box-shadow: none;
+      border: 0;
+      border-radius: 0;
       overflow: hidden;
     }
 
@@ -95,9 +91,9 @@ Select the specific frame while generating code using Anima plugin.
       display: flex;
       align-items: center;
       justify-content: center;
-      background: #20263a;
-      border: 2px solid var(--gold);
-      color: var(--gold);
+      background: #f2eadf;
+      border: 2px dashed #9b8068;
+      color: #735b47;
       font-size: 14px;
       font-weight: 700;
       letter-spacing: 2px;
@@ -120,8 +116,8 @@ Select the specific frame while generating code using Anima plugin.
       color: #fff;
       font: 700 18px Arial, Helvetica, sans-serif;
       cursor: pointer;
-      border-radius: 8px;
-      box-shadow: 0 8px 18px rgb(0 0 0 / 18%);
+      border-radius: 0;
+      box-shadow: none;
     }
 
     button:active { transform: translateY(1px); }
@@ -130,7 +126,7 @@ Select the specific frame while generating code using Anima plugin.
     .purple { background: var(--purple); }
     .blue { background: var(--blue); }
     .cyan { background: var(--cyan); }
-    .dark { background: #090d18; }
+    .dark { background: var(--ink); }
 
     .icon {
       width: 170px;
@@ -140,9 +136,9 @@ Select the specific frame while generating code using Anima plugin.
       align-items: center;
       justify-content: center;
       border-radius: 50%;
-      background: linear-gradient(145deg, #30243f, #242a43);
-      border: 2px solid rgb(255 107 138 / 45%);
-      box-shadow: 0 16px 35px rgb(0 0 0 / 24%);
+      background: #f1dfcd;
+      border: 0;
+      box-shadow: none;
     }
 
     .list {
@@ -176,8 +172,8 @@ Select the specific frame while generating code using Anima plugin.
       color: #fff;
       font-size: 17px;
       cursor: pointer;
-      border-radius: 8px;
-      box-shadow: 0 8px 16px rgb(0 0 0 / 18%);
+      border-radius: 0;
+      box-shadow: none;
     }
 
     form {
@@ -193,7 +189,7 @@ Select the specific frame while generating code using Anima plugin.
     .field label {
       display: block;
       margin-bottom: 6px;
-      color: var(--gold);
+      color: #735b47;
       font-size: 15px;
     }
 
@@ -205,8 +201,8 @@ Select the specific frame while generating code using Anima plugin.
       border: 0;
       background: var(--field);
       color: var(--ink);
-      border: 1px solid rgb(234 203 131 / 12%);
-      border-radius: 6px;
+      border: 0;
+      border-radius: 0;
       font: 16px Arial, Helvetica, sans-serif;
     }
 
@@ -220,7 +216,7 @@ Select the specific frame while generating code using Anima plugin.
     }
 
     @media (max-width: 430px) {
-      body { padding: 0; background: #0d1120; }
+      body { padding: 0; background: #fffaf2; }
       .screens { gap: 0; }
       .phone {
         width: 100vw;
@@ -237,7 +233,7 @@ Select the specific frame while generating code using Anima plugin.
       <div class="logo">CELZANA COLLEGE</div>
       <h1 style="margin-top: 56px">CELZANA<br>CULTURAL EVENTS</h1>
       <div class="icon" aria-label="Music">
-        <svg width="100" height="100" viewBox="0 0 24 24" fill="none" stroke="#ff6b8a"
+        <svg width="100" height="100" viewBox="0 0 24 24" fill="none" stroke="#9a6647"
              stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img"
              aria-label="Music note">
           <path d="M9 18V5l12-2v13"/>
@@ -327,11 +323,13 @@ Select the specific frame while generating code using Anima plugin.
 </body>
 </html>
 
+
 ```
 
 ## OUTPUT:
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/165934de-3928-4239-9593-f9aeb5da57c7" />
+<img width="1782" height="960" alt="image" src="https://github.com/user-attachments/assets/48b2561b-ac1a-4036-8fd6-944ffd4ad70e" />
+
 
 ## RESULT:
 The program to design, develop and deploy a web application for event registration using Figma UI tool is completed successfully.
